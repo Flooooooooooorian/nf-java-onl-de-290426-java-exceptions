@@ -3,7 +3,12 @@ class Andi {
         System.out.println("Andi: Ich fahre zu Bella");
         String pizza;
 
-        pizza = Bella.machPizza();
+//        try {
+            pizza = Bella.machPizza();
+//        }
+//        catch (OfenKaputtException exception) {
+//            pizza = "Pizza von anderer Pizzeria";
+//        }
 
         System.out.println("Andi: Liefere fertige Pizza aus");
         return pizza;
